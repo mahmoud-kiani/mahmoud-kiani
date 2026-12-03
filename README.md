@@ -11,6 +11,10 @@ I research explainable AI and multimodal learning for depression screening, with
 - **Evaluation:** investigating data leakage, shortcut learning, reporting consistency, and uncertainty.
 - **Reproducibility:** making research questions, experimental choices, and evaluation procedures easier to inspect.
 
+### Featured project
+
+[Participant Evaluation Audit](https://github.com/mahmoud-kiani/participant-evaluation-audit) — a small Python utility for participant split checks and transparent binary-classification reporting, with synthetic examples, unit tests and a bilingual guide. This is a research-support tool, not a clinical model.
+
 ### Research profiles
 
 [ORCID](https://orcid.org/0009-0001-7117-2593) · [Google Scholar](https://scholar.google.com/citations?user=1ZJLxnYAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/mahmoud-kiani-ghaleh-tol-01280737/) · [ResearchGate](https://www.researchgate.net/profile/Mahmoud-Kiani-Ghaleh-Tol) · [CIVILICA](https://civilica.com/p/687379/)
@@ -35,6 +39,10 @@ I welcome research discussions on explainable AI, speech and text analysis, ment
 - **یادگیری چندوجهی:** مطالعهٔ نقش مکمل گفتار و متن در پژوهش‌های سلامت روان.
 - **ارزیابی:** بررسی نشت اطلاعات، یادگیری میان‌بُر، سازگاری گزارش نتایج و عدم‌قطعیت.
 - **بازتولیدپذیری:** روشن‌کردن پرسش پژوهش، انتخاب‌های آزمایشی و روش ارزیابی برای بررسی دقیق‌تر.
+
+### پروژهٔ منتخب
+
+[ابزار بررسی ارزیابی در سطح شرکت‌کننده](https://github.com/mahmoud-kiani/participant-evaluation-audit) برای کنترل هم‌پوشانی افراد میان بخش‌های داده و گزارش شفاف معیارهای دسته‌بندی ساخته شده است؛ همراه با مثال ساختگی، آزمون نرم‌افزاری و راهنمای دوزبانه. این ابزار، مدل تشخیصی یا نتیجهٔ مقاله نیست.
 
 ### ارتباط پژوهشی
 
