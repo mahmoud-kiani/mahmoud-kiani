@@ -2,6 +2,10 @@
 
 **PhD Candidate in Artificial Intelligence · IT Instructor**
 
+**[Kiani AI Audit Lab](https://kiani-ai-audit-lab.premst-3507.chatgpt.site/#en)** · Check participant overlap across training, validation and test sets in your browser. Try the synthetic examples or inspect a CSV locally.
+
+<p dir="rtl"><a href="https://kiani-ai-audit-lab.premst-3507.chatgpt.site/#fa"><strong>آزمایشگاه کیانی برای ارزیابی هوش مصنوعی</strong></a> · هم‌پوشانی افراد را بین مجموعه‌های آموزش، اعتبارسنجی و آزمون بررسی کنید. با دو نمونهٔ ساختگی شروع کنید یا فایل خود را در مرورگر بررسی کنید.</p>
+
 I research explainable AI and multimodal learning for depression screening, with a focus on speech and text, evaluation validity, and reproducible experiments.
 
 ### Research focus
