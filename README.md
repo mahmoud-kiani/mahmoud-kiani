@@ -2,6 +2,10 @@
 
 **PhD Candidate in Artificial Intelligence · IT Instructor**
 
+**[Kiani AI Research Paper Auditor](https://kiani-ai-paper-auditor.premst-3507.chatgpt.site/#en)** · Recalculate six binary classification metrics from a confusion matrix, check the test sample size and review data leakage reporting.
+
+<p dir="rtl"><a href="https://kiani-ai-paper-auditor.premst-3507.chatgpt.site/#fa"><strong>ابزار کیانی برای بررسی نتایج مقاله‌های هوش مصنوعی</strong></a> · شش معیار طبقه‌بندی دودویی را از روی ماتریس درهم‌ریختگی محاسبه کنید، تعداد نمونه‌های آزمون را بسنجید و گزارش روش پژوهش را از نظر احتمال نشت داده بررسی کنید.</p>
+
 **[Kiani AI Audit Lab](https://kiani-ai-audit-lab.premst-3507.chatgpt.site/#en)** · Check participant overlap across training, validation and test sets in your browser. Try the synthetic examples or inspect a CSV locally.
 
 <p dir="rtl"><a href="https://kiani-ai-audit-lab.premst-3507.chatgpt.site/#fa"><strong>آزمایشگاه کیانی برای ارزیابی هوش مصنوعی</strong></a> · هم‌پوشانی افراد را بین مجموعه‌های آموزش، اعتبارسنجی و آزمون بررسی کنید. با دو نمونهٔ ساختگی شروع کنید یا فایل خود را در مرورگر بررسی کنید.</p>
